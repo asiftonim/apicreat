@@ -52,6 +52,7 @@ class HomeScreen extends StatelessWidget {
                     Obx(() {
                       return GestureDetector(
                         onTap: (){
+                          Get.toNamed(AppRoute.addProductPage);
                         },
                         child: CircleAvatar(
                           radius: 25,

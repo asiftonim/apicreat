@@ -35,7 +35,7 @@ class ProductDetailsScreen extends StatelessWidget {
                 children: [
                   Text(product.title,
                       style:
-                      TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+                      TextStyle(fontSize: 40, fontWeight: FontWeight.bold)),
                   SizedBox(height: 8),
                   Text("\$${product.price}",
                       style: TextStyle(
@@ -45,11 +45,11 @@ class ProductDetailsScreen extends StatelessWidget {
                   TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
                   SizedBox(height: 12),
                   if (product.brand != null)
-                    Text("Brand: ${product.brand}"),
+                    Text("Brand: ${product.brand}",style: TextStyle(fontWeight: FontWeight.bold,fontSize: 16),),
                   if (product.sku != null)
-                    Text("SKU: ${product.sku}"),
+                    Text("SKU: ${product.sku}",style: TextStyle(fontSize: 16,fontWeight: FontWeight.bold),),
                   SizedBox(height: 12),
-                  Text("Reviews:", style: TextStyle(fontWeight: FontWeight.bold)),
+                  Text("Reviews:", style: TextStyle(fontWeight: FontWeight.bold,fontSize: 20)),
                   ...product.reviews.map((review) => Padding(
                     padding: EdgeInsets.symmetric(vertical: 4),
                     child: Text(
